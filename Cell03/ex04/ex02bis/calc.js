@@ -1,0 +1,1 @@
+setInterval(()=>alert("Please, use me..."),3e4);$("#f").submit(e=>{e.preventDefault();let a=$("#l").val(),b=$("#r").val(),c=$("#o").val(),x=+a,y=+b;if(!/^\d+$/.test(a)||!/^\d+$/.test(b))return alert("Error :(");let z=(c=="/"||c=="%")&&!y?"It's over 9000!":eval(x+c+y);alert(z);console.log(z)});

@@ -1,0 +1,1 @@
+let s=200,i=0,c=["red","green","blue"],u=()=>$("#b").css({width:s,height:s,background:c[i]});$("#b").click(()=>{s=s+10>420?200:s+10;i=(i+1)%3;u()}).mouseleave(()=>{s=Math.max(200,s-5);i=(i+2)%3;u()});
